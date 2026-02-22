@@ -1,0 +1,329 @@
+.header3 {
+  max-width: 100%;
+  height: 115px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: sticky;
+  top: 0;
+  z-index: 3;
+  background-color: white;
+}
+.header3-center {
+  width: 100%;
+  max-width: 1992px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.header3-center-center {
+  max-width: 1650px;
+  width: 100%;
+  height: 100%;
+}
+.header3-search {
+  width: 100%;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+}
+.header3-search-img1 {
+  width: 34px;
+  height: 34px;
+}
+.header3-search-box-input {
+  padding-right: 20px;
+}
+.header3-search-box-input input {
+  width: 870px;
+  height: 40px;
+  outline: none;
+  border: none;
+  border-radius: 8px;
+  padding-right: 20px;
+  background-color: #f0f0f1;
+}
+.header3-search-box-input input[type="text"] {
+  font-family: var(--font-family);
+  font-size: 12px;
+}
+.header3-search-left {
+  padding-right: 20px;
+  padding-left: 15px;
+}
+.header-search-center-left-register {
+  width: 135px;
+  height: 40px;
+  border: 1px solid lightgrey;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 8px;
+  font-family: var(--font-family);
+  font-size: 12px;
+  column-gap: 5px;
+  text-decoration: none;
+  color: #2b2b2b;
+  font-weight: bold;
+}
+.header-search-center-left-register img {
+  width: 24px;
+  height: 24px;
+}
+.header-search-center-left-register div {
+  width: 1px;
+  height: 12px;
+  background-color: black;
+}
+.header3-search-left-basket img {
+  padding-right: 20px;
+  padding-left: 20px;
+  border-right: 1px solid lightgray;
+}
+.header3-search-left-back {
+  width: 165px;
+  height: 45px;
+  background-color: #fff3f6;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.header3-search-left-backk a {
+  font-family: var(--font-family);
+  font-size: 14px;
+  color: #ef4056;
+  white-space: nowrap;
+  text-decoration: none;
+}
+.header3-search-left-back-arrow img {
+  padding-right: 10px;
+}
+.header3-center-menu {
+  width: 100%;
+  height: 45px;
+  padding: 0 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.header3-menu {
+  width: 390px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+}
+.header3-active-menu-right {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.header3-active-menu {
+  font-family: var(--font-family);
+  font-size: 14px;
+  text-decoration: none;
+  color: #2b2b2b;
+  padding-right: 5px;
+  padding-left: 20px;
+}
+.header3-active-menu-right2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-right: 10px;
+  border-right: 1px solid lightgray;
+}
+.header3-active-menu2 {
+  font-family: var(--font-family);
+  font-size: 11px;
+  text-decoration: none;
+  color: gray;
+  padding-right: 5px;
+  padding-left: 20px;
+}
+.header3-menu-left {
+  width: 184px;
+  height: 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  bottom: 4px;
+}
+.header3-box-location{
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.header3-box-location p {
+  font-family: var(--font-family);
+  font-size: 12px;
+  text-decoration: none;
+  color: #2b2b2b;
+  cursor: pointer;
+}
+.header3-location {
+  width: 185px;
+  height: 35px;
+  background-color: #364566;
+  border-radius: 6px;
+  font-family: var(--font-family);
+  font-size: 12px;
+  color: white;
+  text-align: center;
+  line-height: 32px;
+  position: absolute;
+  right: 0;
+  top: 45px;
+  opacity: 0;
+  z-index: 3;
+}
+.header3-location p {
+  font-family: var(--font-family);
+  font-size: 12px;
+  color: white;
+  text-align: center;
+  line-height: 32px;
+}
+.header3-box-location:hover  .header3-location {
+  opacity: 1;
+}
+.header3-center-menu .header3-menu div:hover{
+  border-bottom:3px solid #029A49;
+}
+#supercity{
+  display: none;
+}
+#supercity:checked ~ .supercity{
+  display: block;
+}
+.supercity {
+  width: 100%;
+  height: 100vh;
+  background-color: #2b2b2b47;
+  z-index: 2;
+  position: fixed;
+  right: 0;
+  top: 0;
+  display: none;
+}
+.supercity-center {
+  width: 465px;
+  height: 322px;
+  background-color: white;
+  border-radius: 8px;
+  position: absolute;
+  top: calc(50% - 322px / 2);
+  left: calc(50% - 465px / 2);
+}
+label[for="close"]{
+  font-size: 30px;
+  cursor: pointer;
+}
+.supercity-center-center{
+  width: 100%;
+  height: 100%;
+  padding: 15px 15px;
+}
+.supercity-header{
+  width: 100%;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 5px;
+  border-bottom: 1px solid rgb(175, 175, 175);
+}
+.supercity-header h3{
+  font-size: 17px;
+  font-family: var(--font-family);
+  font-weight: bold;
+}
+.supercity-body{
+  width: 100%;
+  height: auto;
+}
+.supercity-body-text1{
+  width: 100%;
+  height: 40px;
+  flex-wrap: nowrap;
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+.supercity-body-text1 h4{
+  font-size: 13px;
+  font-family: var(--font-family);
+  color: gray;
+}
+.supercity-body-text2{
+  width: 100%;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 5px;
+}
+.supercity-body-text2 div{
+  width: 5px;
+  height: 5px;
+  background-color: gray;
+  border-radius: 100%;
+}
+.supercity-body-text2 h4{
+  font-family: var(--font-family);
+  font-size: 12px;
+  color: rgb(100, 99, 99);
+}
+.supercity-body-box1{
+  width: 100%;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 5px;
+  background-color: #FEF6E9;
+  border-radius: 10px;
+}
+.supercity-body-box1 h4{
+  font-family: var(--font-family);
+  font-size: 14px;
+  color: #f9a825;
+}
+.supercity-body-box2{
+  width: 100%;
+  height: 50px;
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #029A49;
+  border-radius: 12px;
+}
+.supercity-body-box2 h4{
+  font-family: var(--font-family);
+  font-size: 13px;
+  color: white;
+}
+.supercity-body-last{
+  width: 100%;
+ height: 30px;
+ margin-top: 10px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+}
+.supercity-body-last h4{
+  font-family: var(--font-family);
+  color: gray;
+  font-size: 13px;
+}
+.supercity-body-last{
+  font-family: var(--font-family);
+  font-size: 14px;
+  color: #19BFD3;
+}

@@ -1,0 +1,10 @@
+.slider {
+  max-width: 100%;
+  height: 400px;
+}
+.slider-center {
+  max-width: 1600px;
+  height: 400px;
+  margin: 0 auto;
+}
+

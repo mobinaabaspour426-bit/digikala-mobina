@@ -1,0 +1,24 @@
+.fourpic2 {
+  max-width: 100%;
+  height: 266px;
+  display: flex;
+  justify-content: center;
+}
+.fourpic2-center {
+  max-width: 1344px;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.fourpic2-center-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.fourpic2-center-item img {
+  width: 95%;
+  height: 95%;
+  border-radius: 8px;
+}

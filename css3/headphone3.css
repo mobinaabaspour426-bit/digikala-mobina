@@ -1,0 +1,180 @@
+.headphone {
+  width: 50px;
+  height: 50px;
+  border-radius: 100%;
+  position: fixed;
+  left: 35px;
+  bottom: 30px;
+  background-color: #05BA58;
+  z-index: 2;
+}
+.headphone-center {
+  width: 100%;
+  height: 100%;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#headphone {
+  display: none;
+}
+#headphone:checked ~ .headphone-center-dam {
+  display: block;
+}
+.headphone-center-dam {
+  width: 100%;
+  height: 100vh;
+  z-index: 2;
+  position: fixed;
+  right: 0;
+  top: 0;
+  display: none;
+}
+.headphone-center-dam-center {
+  width: 355px;
+  height: 480px;
+  background-color: white;
+  border: 1px solid #05BA58;
+  border-radius: 8px;
+  position: absolute;
+  left: 40px;
+  bottom: 80px;
+}
+.headphone-center-center {
+  width: 100%;
+  height: 100%;
+display: flex;
+flex-direction: column;
+}
+.headphone-center-header {
+  width: 100%;
+  height: 60px;
+  background-color: #05BA58;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  position: sticky;
+  top: 0;
+  z-index: 3;
+}
+.headphone-header {
+  width: 100%;
+  height: 100%;
+  padding: 0 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.headphone-header h3 {
+  color: white;
+  font-family: var(--font-family);
+  cursor: pointer;
+}
+#close {
+  display: none;
+}
+label[for="close"] {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+}
+#close:checked ~ .headphone-center-dam-center {
+  display: none;
+}
+.headphone-body {
+  width: 100%;
+  flex: 1;
+  overflow-y: auto;
+  padding: 0 8px;
+
+}
+.headphone-body-hello {
+  width: 100%;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  padding-right: 15px;
+}
+.headphone-body-hello h3 {
+  font-family: var(--font-family);
+}
+.headphone-body-text {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  padding-right: 5px;
+}
+.headphone-body-text h3 {
+  font-size: 14px;
+  font-family: var(--font-family);
+  line-height: 30px;
+}
+.headphone-body-text2 {
+  width: 100%;
+  height: 70px;
+  display: flex;
+  padding: 0 5px;
+  margin-bottom: 8px;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid rgb(165, 165, 165);
+  border-radius: 16px;
+}
+.headphone-body-text2 h3 {
+  font-family: var(--font-family);
+  font-size: 14px;
+}
+.headphone-body-text3 {
+  width: 100%;
+  height: 90px;
+  display: flex;
+  padding: 0 5px;
+  margin-bottom: 8px;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid rgb(175, 175, 175);
+  border-radius: 16px;
+}
+.headphone-body-text3 h3 {
+  font-family: var(--font-family);
+  font-size: 14px;
+}
+.headphone-body-text4 {
+  width: 100%;
+  height: 110px;
+  display: flex;
+  padding: 0 5px;
+  margin-bottom: 8px;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid rgb(175, 175, 175);
+  border-radius: 16px;
+}
+.headphone-body-text4 h3 {
+  font-family: var(--font-family);
+  font-size: 14px;
+  line-height: 25px;
+}
+.headphone-body-last{
+  width: 100%;
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.headphone-body-last-center{
+  width: 120px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background-color: #05BA58;
+  border-radius: 25px;
+}
+.headphone-body-last-center h3{
+  font-family: var(--font-family);
+  font-size: 15px;
+  color: white;
+  cursor: pointer;
+}

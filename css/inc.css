@@ -1,0 +1,139 @@
+.inc {
+  max-width: 100%;
+  height: 320px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.inc-center {
+  max-width: 1340px;
+  width: 100%;
+  height: 290px;
+  border-radius: 16px;
+  overflow: hidden;
+  padding: 20px 10px;
+  background-color: #dc314e;
+}
+.first {
+  background-color: #dc314e;
+}
+.inc-svg {
+  width: 88px;
+  height: 88px;
+  margin: 0 auto;
+}
+.clock {
+  width: fit-content;
+  display: flex;
+  margin: 10px auto;
+  column-gap: 5px;
+  flex-direction: row-reverse;
+  padding: 5px;
+}
+.hours,
+.minutes,
+.secends {
+  padding: 0 5px;
+  height: 24px;
+  background-color: white;
+  border-radius: 4px;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: bold;
+  font-family: var(--font-family);
+}
+.colon {
+  color: whitesmoke;
+}
+.inc-svg1 {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto;
+}
+.inc-arrow p {
+  font-family: var(--font-family);
+  color: white;
+  font-size: 11px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.inc-arrow img {
+  width: 18px;
+  height: 18px;
+  color: aliceblue;
+}
+.secend {
+  background-color: white;
+}
+.secend div img {
+  width: 132px;
+  height: 132px;
+  margin: 0 auto;
+  padding-top: 10px;
+  display: block;
+  margin-bottom: 10px;
+}
+.secend p {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+  font-family: var(--font-family);
+  font-size: 12px;
+  color: gray;
+  line-height: 20px;
+  margin-bottom: 10px;
+  padding: 0 5px;
+}
+.price {
+  width: 100%;
+  height: 20px;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: row-reverse;
+  padding-right: 9px;
+  padding-left: 8px;
+  font-family: var(--font-family);
+  font-size: 15px;
+}
+.price-discount {
+  padding: 2px 5px;
+  background-color: #dc314e;
+  color: white;
+  border-radius: 16px;
+  font-size: 11px;
+  font-family: var(--font-family);
+}
+.price-reale {
+  color: gray;
+  text-decoration: line-through;
+  padding-top: 9px;
+  margin-right: auto;
+  margin-left: 25px;
+  width: fit-content;
+  font-family: var(--font-family);
+  font-size: 12px;
+}
+.inc-final-first{
+  margin: 0 auto;
+  display: block;
+}
+.inc-final {
+  width: 60px;
+  height: 60px;
+  border: 2px solid #19bfd3;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 80px;
+  margin-bottom: 10px;
+  margin-right: 45px;
+}
+.inc-final img {
+  width: 34px !important;
+  height: 34px !important;
+}

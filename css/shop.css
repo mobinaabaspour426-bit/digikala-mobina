@@ -1,0 +1,110 @@
+.shop {
+  max-width: 100%;
+  height: 430px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 10px;
+}
+.shop-center {
+  max-width: 1340px;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid lightgray;
+  border-radius: 16px;
+  padding: 0px 15px;
+}
+.shop-center-item {
+  width: 100%;
+  height: 345px;
+  display: block;
+}
+.shop-center-item-text {
+  width: 1334px;
+  height: 44px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+.shop-center-item-text img {
+  width: 24px;
+  height: 24px;
+  margin-top: 4px;
+  margin-left: 5px;
+}
+.shop-center-item-text p {
+  font-size: 20px;
+  font-family: var(--font-family);
+}
+.shop-center-item-text-p {
+  position: absolute;
+  left: 20px;
+  top: 7px;
+  color: #19c5e0;
+  font-size: 12px !important;
+}
+.swiper-slide-shop {
+  width: 90%;
+  height: 90%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  padding-bottom: 16px;
+}
+.swiper-slide-shop::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 30%;
+  width: 60%;
+  height: 1px;
+  background-color: lightgrey;
+  transform: translateX(-50%);
+}
+.swiper-slide:nth-child(1) .swiper-slide-shop::after,
+.swiper-slide:nth-child(2) .swiper-slide-shop::after,
+.swiper-slide:nth-child(4) .swiper-slide-shop::after,
+.swiper-slide:nth-child(5) .swiper-slide-shop::after,
+.swiper-slide:nth-child(7) .swiper-slide-shop::after,
+.swiper-slide:nth-child(8) .swiper-slide-shop::after,
+.swiper-slide:nth-child(10) .swiper-slide-shop::after,
+.swiper-slide:nth-child(11) .swiper-slide-shop::after,
+.swiper-slide:nth-child(13) .swiper-slide-shop::after,
+.swiper-slide:nth-child(14) .swiper-slide-shop::after,
+.swiper-slide:nth-child(16) .swiper-slide-shop::after,
+.swiper-slide:nth-child(17) .swiper-slide-shop::after{
+  display: block;
+}
+.swiper-slide-shop::after {
+  display: none;
+}
+.swiper-slide-shop img {
+  width: 86px;
+  height: 86px;
+}
+.swiper-slide-shop span {
+  font-size: 30px;
+  align-items: center;
+  padding: 0px 10px;
+  color: #19c5e0;
+  font-family: var(--font-family);
+}
+.swiper-slide-shop p {
+  font-size: 12px;
+  font-family: var(--font-family);
+  overflow-wrap: break-word;
+  text-align: right;
+  line-height: 20px;
+  letter-spacing: 4px;
+  color: gray;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}

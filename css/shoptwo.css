@@ -1,0 +1,107 @@
+.shoptwo {
+  max-width: 100%;
+  height: 420px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 10px;
+}
+.shoptwo-center {
+  max-width: 1340px;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid lightgray;
+  border-radius: 16px;
+  padding: 10px 10px;
+}
+.shoptwo-center-item {
+  width: 100%;
+  height: 360px;
+  display: block;
+  padding-top: 3px;
+  padding-bottom: 20px;
+  padding-right: 16px;
+  padding-left: 16px;
+}
+.shoptwo-center-item-text {
+  width: 100%;
+  height: 44px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.shoptwo-center-item-text img {
+  width: 24px;
+  height: 24px;
+  margin-top: 4px;
+  margin-left: 5px;
+}
+.shoptwo-center-item-text p {
+  font-size: 20px;
+  font-family: var(--font-family);
+}
+.swiper-slide-shoptwo {
+  width: 90%;
+  height: 90%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  padding-bottom: 16px;
+}
+.swiper-slide-shoptwo img {
+  width: 86px;
+  height: 86px;
+}
+.swiper-slide-shoptwo span {
+  font-size: 30px;
+  align-items: center;
+  padding: 0px 10px;
+  color: #19c5e0;
+  font-family: var(--font-family);
+}
+.swiper-slide-shoptwo p {
+  font-size: 12px;
+  font-family: var(--font-family);
+  overflow-wrap: break-word;
+  text-align: right;
+  line-height: 25px;
+  letter-spacing: 4px;
+  color: gray;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  overflow: hidden;
+}
+.swiper-slide-shoptwo::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 30%;
+  width: 60%;
+  height: 1px;
+  background-color: lightgrey;
+  transform: translateX(-50%);
+}
+.swiper-slide:nth-child(1) .swiper-slide-shoptwo::after,
+.swiper-slide:nth-child(2) .swiper-slide-shoptwo::after,
+.swiper-slide:nth-child(4) .swiper-slide-shoptwo::after,
+.swiper-slide:nth-child(5) .swiper-slide-shoptwo::after,
+.swiper-slide:nth-child(7) .swiper-slide-shoptwo::after,
+.swiper-slide:nth-child(8) .swiper-slide-shoptwo::after,
+.swiper-slide:nth-child(10) .swiper-slide-shoptwo::after,
+.swiper-slide:nth-child(11) .swiper-slide-shoptwo::after,
+.swiper-slide:nth-child(13) .swiper-slide-shoptwo::after,
+.swiper-slide:nth-child(14) .swiper-slide-shoptwo::after,
+.swiper-slide:nth-child(16) .swiper-slide-shoptwo::after,
+.swiper-slide:nth-child(17) .swiper-slide-shoptwo::after {
+  display: block;
+}
+.swiper-slide-shoptwo::after {
+  display: none;
+}

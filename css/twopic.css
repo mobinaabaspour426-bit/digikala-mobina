@@ -1,0 +1,24 @@
+.twopic {
+  max-width: 100%;
+  height: 266px;
+  display: flex;
+  justify-content: center;
+}
+.twopic-center {
+  max-width: 1344px;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.twopic-center-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.twopic-center-item img {
+  width: 99%;
+  height: 95%;
+  border-radius: 8px;
+}
